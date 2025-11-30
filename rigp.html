@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="rigp.css" />
+  <script src="rigp.js" defer></script>
+</head>
+<body>
+  <main class="gallery-app">
+    <header class="gallery-header">
+      <h1>Responsive Image Gallery</h1>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search captions or tags..." aria-label="Search images">
+        <select id="sort" aria-label="Sort images">
+          <option value="relevance">Sort: Relevance</option>
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Gallery grid -->
+    <section id="gallery" class="gallery-grid" aria-live="polite">
+       <img src="images/beach.jpg" alt="Beach">
+  <img src="images/corso.jpg" alt="Cane Corso">
+  <img src="images/g-wagon.jpg" alt="Mercedes G-Wagon">
+      <!-- JS will inject .gallery-item elements here -->
+    </section>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+      <button class="lb-close" aria-label="Close (Esc)">✕</button>
+      <button class="lb-prev" aria-label="Previous image">◀</button>
+      <div class="lb-content">
+        <img id="lb-img" src="" alt="">
+        <p id="lb-caption"></p>
+      </div>
+      <button class="lb-next" aria-label="Next image">▶</button>
+    </div>
+  </main>
+</body>
+</html>
